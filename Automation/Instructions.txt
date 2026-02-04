@@ -1,0 +1,3 @@
+Project: SQA Lab 01 - Automation
+Status: Initializing scripts
+Tools: Selenium/Cypress (TBD)
